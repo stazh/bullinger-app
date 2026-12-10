@@ -75,7 +75,7 @@ declare variable $config:address-by-id := true();
 declare variable $config:default-language := "en";
 
 
-declare variable $config:odd-media := ("web", "print", "latex", "epub");
+declare variable $config:odd-media := ("web", "print");
 
 
 (:
@@ -578,7 +578,8 @@ declare variable $config:allowed-xpath := (
     "//text[@xml:lang='pl']/body",
     "! (.//text[@xml:lang = 'la']/body | .//text/body)[1]",
     "//div[@type='original']",
-    "//article-meta"
+    "//article-meta",
+    "//facsimile"
 );
 
 (:~
